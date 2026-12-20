@@ -1,163 +1,75 @@
-<h1 align="center">
-  Hi, I'm Lý Minh Thư
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-</h1>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=7AA2F7&size=24&center=true&vCenter=true&width=720&height=50&lines=Welcome+to+my+profile+%F0%9F%91%8B;Fullstack+Developer+%E2%80%A2;Building+software+that+solves+real+problems">
-  </a>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:7aa2f7&height=200&section=header&text=Lý%20Minh%20Thư&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20·%20Data%20%26%20AI&descSize=18&descAlignY=58" alt="header" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dellacee&label=Profile%20views&color=7AA2F7&style=flat" alt="Profile views" height="25"/>
-  <a href="https://github.com/dellacee?tab=followers">
-    <img src="https://img.shields.io/github/followers/dellacee?label=Followers&style=flat&color=7AA2F7" alt="Followers"/>
-  </a>
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Building+software+that+solves+real+problems;Frontend+%C3%97+Backend+%C3%97+Data%2FAI;Clean+architecture+%7C+Agentic+AI" alt="Typing SVG" />
+</a>
 
----
+<br/>
 
-## <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="40px"> About me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/minh-th%C6%B0-l%C3%BD-01bb28263/)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:lmthu2435@gmail.com)
+![Views](https://komarev.com/ghpvc/?username=dellacee&style=flat-square&color=7aa2f7&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/dellacee?style=flat-square&color=7aa2f7&label=FOLLOWERS)
 
-<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/BferOKonYOspm28AiB/giphy.gif"/>
-
-- 🎓 I'm a student at **University of Economics in Ho Chi Minh City**
-- 💻 Fullstack Developer — `Frontend` × `Backend` × `Data/AI`
-- 🚀 I love using **Software as a solution** for every `Problem`
-- 🧠 Always exploring `new tech`, `clean architecture`, and `agentic AI`
-- 📫 Reach me at **lyminhthu24032005@gmail.com**
-
-<br clear="right"/>
+</div>
 
 ---
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40px"> Connect with me
+## 👋 About me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/minh-th%C6%B0-l%C3%BD-01bb28263/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:lyminhthu24032005@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/dellacee">
-    <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+- 🎓 Student at **University of Economics Ho Chi Minh City**
+- 💻 Fullstack developer: Frontend × Backend × Data/AI
+- 🧩 *Software as a solution* — every problem deserves a clean, simple answer
+- 🌱 Exploring new tech, clean architecture and agentic AI
 
----
+## 🚀 Featured project
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="40px"> Tech Stack
+<table>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/dellacee/ai-short-film-studio">🎬 AI Short Film Studio</a></h3>
+      Write a story, pick a style, get a short film. Each sentence becomes a shot, rendered by a pluggable video provider with credit tracking and live progress.<br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
-### 💻 Languages
+## 🛠 Tech stack
 
-<p align="center">
-  <img alt="Python"     src="https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white">
-  <img alt="Java"       src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img alt="C++"        src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  <img alt="Go"         src="https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white">
-  <img alt="Rust"       src="https://img.shields.io/badge/Rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white">
-  <img alt="Kotlin"     src="https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white">
-</p>
+<div align="center">
 
-### 🧩 Frameworks & Libraries
+| | |
+|:--|:--|
+| **Languages** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
+| **Frameworks** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| **Data & AI** | ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| **Tools** | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
 
-<p align="center">
-  <img alt="React"      src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
-  <img alt="Next.js"    src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white">
-  <img alt="Django"     src="https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white">
-  <img alt="FastAPI"    src="https://img.shields.io/badge/FastAPI-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white">
-  <img alt="Spring"     src="https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white">
-  <img alt="Flutter"    src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white">
-  <img alt=".NET"       src="https://img.shields.io/badge/.NET-%23512BD4.svg?style=for-the-badge&logo=.net&logoColor=white">
-</p>
+</div>
 
-### 🤖 Data & AI
+## 📊 GitHub stats
 
-<p align="center">
-  <img alt="PyTorch"      src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white">
-  <img alt="TensorFlow"   src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white">
-  <img alt="Pandas"       src="https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white">
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white">
-  <img alt="Jupyter"      src="https://img.shields.io/badge/Jupyter-%23F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white">
-</p>
+<div align="center">
 
-### 🛠️ Tools & Platforms
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=dellacee&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0,1a1b26" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dellacee&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=Jupyter%20Notebook,Roff" alt="top languages" />
 
-<p align="center">
-  <img alt="Docker"     src="https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white">
-  <img alt="Git"        src="https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white">
-  <img alt="VS Code"    src="https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img alt="MongoDB"    src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img alt="Linux"      src="https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black">
-</p>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dellacee&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="activity" />
 
----
+<img src="https://raw.githubusercontent.com/dellacee/dellacee/output/github-contribution-grid-snake-dark.svg" alt="snake" />
 
-<p align="center">
-  <a href="https://github.com/piyushsuthar/github-readme-quotes">
-    <img alt="Quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&animation=grow_out_in&quoteCategory=programming">
-  </a>
-</p>
+</div>
 
----
+<div align="center">
 
-## <img src="https://media.giphy.com/media/W3vX6T7iPvVzC/giphy.gif" width="40px"> GitHub Stats
+<br/>
 
-<details open><summary><h3>🔥 Streak Stats</h3></summary>
+*Build software that solves real problems — premium, simple, and human.*
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dellacee&theme=tokyonight&hide_border=true" alt="Streak Stats"/>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b26&height=100&section=footer" alt="footer" />
 
-</details>
-
-<details open><summary><h3>💻 Profile Stats</h3></summary>
-
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img alt="Stats" height="180" src="https://github-readme-stats.vercel.app/api?username=dellacee&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img alt="Top Languages" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dellacee&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook,Roff"/>
-  </a>
-</p>
-
-</details>
-
-<details><summary><h3>⚡ Activity Graph</h3></summary>
-
-<p align="center">
-  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=dellacee&bg_color=1a1b27&color=7aa2f7&line=628edb&point=64bfaf&area=true&hide_border=true" alt="Activity Graph"/>
-  </a>
-</p>
-
-</details>
-
-<details><summary><h3>🏆 Trophies</h3></summary>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=dellacee&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies"/>
-  </a>
-</p>
-
-</details>
-
----
-
-## 🐍 Snake Eating My Contributions
-
-<p align="center">
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/dellacee/dellacee/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
----
-
-<p align="center"><i>"Build software that solves real problems — premium, simple, and human."</i></p>
-
+</div>
